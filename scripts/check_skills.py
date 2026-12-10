@@ -5,6 +5,8 @@ Usage: check_skills.py   exits 1 on a problem.
 """
 import glob, os, re, sys
 
+import yaml  # pip install pyyaml
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ALLOWED = {"name", "description", "license", "compatibility", "metadata", "allowed-tools"}
 LIMITS = {"name": 64, "description": 1024, "compatibility": 500}
@@ -17,7 +19,16 @@ for path in sorted(glob.glob(f"{ROOT}/plugins/*/skills/*/SKILL.md")):
     if not m:
         errs.append(f"{rel}: no YAML frontmatter")
         continue
-    fields = dict(re.findall(r"^([a-z-]+):[ \t]*(.*)$", m.group(1), re.M))
+    # Strict YAML: Copilot CLI and Codex reject frontmatter that Claude Code accepts, such as an unquoted ": ".
+    try:
+        fields = yaml.safe_load(m.group(1))
+    except yaml.YAMLError as e:
+        errs.append(f"{rel}: frontmatter is not valid YAML: {str(e).splitlines()[0]}")
+        continue
+    if not isinstance(fields, dict):
+        errs.append(f"{rel}: frontmatter is not a YAML mapping")
+        continue
+    fields = {k: v if isinstance(v, (dict, list)) else str(v) for k, v in fields.items() if v is not None}
     for k in sorted(set(fields) - ALLOWED):
         errs.append(f"{rel}: field '{k}' is not part of the Agent Skills format")
     for k in ("name", "description"):

@@ -1,11 +1,11 @@
 ---
 name: tigergraph-cli
-description: Operate and troubleshoot a self-managed TigerGraph cluster from the shell — `gadmin` (service status, start/stop/restart, configuration, logs, backup, cluster resize), `gsql` (schema, loading jobs, queries, users) and the cluster scripts (`grun`, `gssh`, `gcollect`, ...). Load it before running commands on a TigerGraph node for any task: a health check, a service that is down, queries or REST calls that hang, fail or time out, a loading job that failed or loaded fewer rows than expected, following one request through the logs, changing a setting, taking a backup, wiping or reloading a graph's data. Also use it when the user asks how to run one of these commands, whether a command (including a GSQL statement) is safe or right for the job, or pastes their output, even if they don't name the command. Does NOT cover how the services fit together — use tigergraph-cluster. Does NOT cover writing GSQL query logic — use the GSQL docs or the tigergraph MCP plugin.
-compatibility: TigerGraph 3.10 or later, self-managed. Needs a shell on a cluster node as the TigerGraph OS user; not applicable to TigerGraph Savanna.
+description: "Operate and troubleshoot a self-managed TigerGraph cluster from the shell — `gadmin` (service status, start/stop/restart, configuration, logs, backup, cluster resize), `gsql` (schema, loading jobs, queries, users) and the cluster scripts (`grun`, `gssh`, `gcollect`, ...). Load it before running commands on a TigerGraph node for any task: a health check, a service that is down, queries or REST calls that hang, fail or time out, a loading job that failed or loaded fewer rows than expected, following one request through the logs, changing a setting, taking a backup, wiping or reloading a graph's data. Also use it when the user asks how to run one of these commands, whether a command (including a GSQL statement) is safe or right for the job, or pastes their output, even if they don't name the command. Does NOT cover how the services fit together — use tigergraph-cluster. Does NOT cover writing GSQL query logic — use the GSQL docs or the tigergraph MCP plugin."
+compatibility: "TigerGraph 3.10 or later, self-managed. Needs a shell on a cluster node as the TigerGraph OS user; not applicable to TigerGraph Savanna."
 license: Apache-2.0
 metadata:
   author: TigerGraph
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # TigerGraph CLI
