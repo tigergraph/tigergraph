@@ -1,11 +1,11 @@
 ---
 name: tigergraph-cluster
-description: How TigerGraph works inside — its services (GPE, GSE, GSQL, RESTPP, NGINX, GUI, CTRL, EXE, IFM, ADMIN, DICT, ETCD, ZooKeeper, Kafka, KAFKACONN, KAFKASTRM-LL, and the file and Kafka loaders), the partition × replica cluster model, high availability and failover, data distribution and skew, how schema changes, data loading and queries flow through a cluster, and what consistency (transactions, isolation, read-after-write) clients get. Use this skill whenever the user asks how TigerGraph works, plans cluster size, HA or disaster recovery across sites, sees a service name in `gadmin status` or a log and wants to know what it does, asks why an operation is blocked when a node is down, or needs to know which service to look at for a problem. Does NOT cover running commands — use tigergraph-cli.
-compatibility: TigerGraph 3.10 or later. Written for self-managed clusters; on TigerGraph Savanna the same concepts apply but the cluster is managed for you.
+description: "How TigerGraph works inside — its services (GPE, GSE, GSQL, RESTPP, NGINX, GUI, CTRL, EXE, IFM, ADMIN, DICT, ETCD, ZooKeeper, Kafka, KAFKACONN, KAFKASTRM-LL, and the file and Kafka loaders), the partition × replica cluster model, high availability and failover, data distribution and skew, how schema changes, data loading and queries flow through a cluster, and what consistency (transactions, isolation, read-after-write) clients get. Use this skill whenever the user asks how TigerGraph works, plans cluster size, HA or disaster recovery across sites, sees a service name in `gadmin status` or a log and wants to know what it does, asks why an operation is blocked when a node is down, or needs to know which service to look at for a problem. Does NOT cover running commands — use tigergraph-cli."
+compatibility: "TigerGraph 3.10 or later. Written for self-managed clusters; on TigerGraph Savanna the same concepts apply but the cluster is managed for you."
 license: Apache-2.0
 metadata:
   author: TigerGraph
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # TigerGraph Cluster
