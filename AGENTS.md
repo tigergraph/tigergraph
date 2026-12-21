@@ -23,4 +23,4 @@ Skills ship to customers and public registries. Do not include internal reposito
 
 ## Evals
 
-Every skill change comes with an eval case in `evals/cases/<skill>.json` that fails without the change and passes with it; CI checks for one. See [evals/README.md](evals/README.md).
+Every skill change comes with an eval case in `evals/cases/<skill>.json` that fails without the change and passes with it; CI checks for one. A change that cannot affect answers, such as a typo fix, gets the `no-eval-needed` label from a maintainer instead. See [evals/README.md](evals/README.md).

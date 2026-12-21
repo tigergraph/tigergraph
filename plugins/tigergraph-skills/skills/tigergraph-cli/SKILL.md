@@ -5,7 +5,7 @@ compatibility: "TigerGraph 3.10 or later, self-managed. Needs a shell on a clust
 license: Apache-2.0
 metadata:
   author: TigerGraph
-  version: "0.1.1"
+  version: "0.1.2"
 ---
 
 # TigerGraph CLI
@@ -37,7 +37,7 @@ Do the lookup yourself and give the user the concrete command, value or step it 
 
 - These tools live on cluster nodes, on the `PATH` of the OS user that installed TigerGraph (often `tigergraph`). Agent shells are often non-login shells that miss that `PATH`. Only if `gadmin` isn't found, try `bash -lc 'gadmin version'`; if that works, run TigerGraph commands through `bash -lc`, otherwise call them directly.
 - If you can't run commands on a node yourself (you're on the user's laptop, or the cluster is remote), write the commands for the user to run and tell them what to look for in the output.
-- Check the version (`gadmin version`, or ask the user) before relying on anything tagged `[4.1+]`, `[4.3+]` or `[before 4.1]`; untagged items work on 3.10 and later.
+- Check the version (`gadmin version`, or ask the user) before relying on anything tagged with a release, such as `[4.1+]`; untagged items work on 3.10 and later.
 - TigerGraph Savanna (the managed cloud service) gives no node shell. Savanna users pause, resume and manage workspaces in the Savanna console or its REST API, run GSQL in the console's GSQL Editor, and can connect agents through the `tigergraph` MCP plugin.
 
 ## Running commands as an agent
