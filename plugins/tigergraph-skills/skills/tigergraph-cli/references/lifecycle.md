@@ -21,7 +21,7 @@ The documented procedure re-initialises ETCD and the cluster (`gadmin init ...`)
 
 ## A node is lost (`cluster-and-ha-management/remove-failed-node`, `cluster-and-ha-management/replace-a-node`)
 
-- `gadmin cluster remove -h` explains removing a failed node; it needs a replication factor above 1. Removal doesn't bring the lost replicas back; adding a replacement machine with `gadmin cluster expand` does. Expansion moves data, needs a backup first and no loading or queries, and takes the cluster offline for a few minutes (tigergraph-cluster, "Changing the layout").
+- `gadmin cluster remove -h` explains removing a failed node; it needs a replication factor above 1. Removal doesn't bring the lost replicas back; adding a replacement machine with `gadmin cluster expand` does. Expansion moves data, needs a backup first and no loading or queries, and takes the cluster offline for a few minutes (tigergraph-cluster, `references/clustering.md`, "Changing the layout").
 - If the node's disk survived and the cluster was installed with hostnames, the replace-a-node page moves the disk to a new machine instead. Check that page's conditions before choosing it.
 
 ## Ports (`reference/ports`)
